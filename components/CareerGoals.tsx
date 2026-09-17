@@ -5,7 +5,9 @@ export default function CareerGoals() {
         <span aria-hidden>☾</span> CAREER GOALS
       </h2>
 
-      <p className="body-copy mb-3">I plan to pursue graduate study in:</p>
+      <p className="body-copy mb-3">
+        Through my M.Eng. at Cornell and beyond, I plan to deepen work in:
+      </p>
       <ul className="space-y-1.5 text-base text-[#c8c8c8] mb-4">
         <li className="bullet-dot">Artificial Intelligence</li>
         <li className="bullet-dot">Human–AI Interaction</li>

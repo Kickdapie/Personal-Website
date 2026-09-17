@@ -1,7 +1,9 @@
 const navItems = [
   { name: 'Welcome', href: '#welcome' },
   { name: 'About', href: '#about' },
+  { name: 'Education', href: '#education' },
   { name: 'Research', href: '#research' },
+  { name: 'Publications', href: '#publications' },
   { name: 'Experience', href: '#experience' },
   { name: 'Skills', href: '#skills' },
   { name: 'Coursework', href: '#coursework' },
@@ -35,7 +37,7 @@ export default function Sidebar() {
           ONLINE
           <span className="animate-blink">_</span>
         </p>
-        <p className="mt-2 text-sm text-mute">Building · researching · shipping</p>
+        <p className="mt-2 text-sm text-mute">Cornell M.Eng · Simons Fellow</p>
       </div>
 
       <div className="panel">
@@ -43,7 +45,44 @@ export default function Sidebar() {
         <ul className="space-y-1.5 text-base text-[#c8c8c8]">
           <li className="flex gap-2"><span className="text-glow">›</span> AI systems</li>
           <li className="flex gap-2"><span className="text-glow">›</span> Human–AI interaction</li>
-          <li className="flex gap-2"><span className="text-glow">›</span> Data science</li>
+          <li className="flex gap-2"><span className="text-glow">›</span> Creativity support tools</li>
+        </ul>
+      </div>
+
+      <div className="panel">
+        <h2 className="panel-title">LINKS</h2>
+        <ul className="space-y-1.5 text-base">
+          <li>
+            <a
+              href="mailto:dannynuyen12345@gmail.com"
+              className="link-glow flex items-center group"
+            >
+              <span className="nav-star group-hover:text-glow">☆</span>
+              Email
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://github.com/kickdapie"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link-glow flex items-center group"
+            >
+              <span className="nav-star group-hover:text-glow">☆</span>
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/danny-nguyen-75396728a/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link-glow flex items-center group"
+            >
+              <span className="nav-star group-hover:text-glow">☆</span>
+              LinkedIn
+            </a>
+          </li>
         </ul>
       </div>
     </aside>

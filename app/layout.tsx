@@ -18,7 +18,8 @@ const mono = VT323({
 
 export const metadata: Metadata = {
   title: 'Danny Nguyen',
-  description: 'Computer Science Student specializing in AI, Human-AI Interaction, and Data Science',
+  description:
+    'Cornell M.Eng. CS student · Simons Fellow · AI, Human–AI Interaction, and Creativity Support Tools',
 }
 
 export default function RootLayout({

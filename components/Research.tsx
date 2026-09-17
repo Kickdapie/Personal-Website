@@ -2,47 +2,62 @@ export default function Research() {
   return (
     <section id="research" className="panel">
       <h2 className="panel-title flex items-center gap-2">
-        <span aria-hidden>☾</span> RESEARCH
+        <span aria-hidden>☾</span> RESEARCH EXPERIENCE
       </h2>
 
       <div className="space-y-6">
         <article>
-          <h3 className="text-glow text-lg sm:text-xl mb-2 leading-snug">
-            DreamLab (Undergraduate Research Scholars Thesis) — Multimodal Inspiration Assistant
-            (2025–2026)
-          </h3>
-          <p className="body-copy mb-3">
-            I&apos;m developing an AI-powered assistant that supports web/UI designers by retrieving
-            visual and textual inspiration from sketches, prompts, or webpage elements. This
-            application will be used in my undergraduate thesis where I will test the effect of
-            Creativity Support Tools on computer science students.
-          </p>
-          <p className="body-copy mb-2">My project combines:</p>
+          <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-2">
+            <h3 className="text-glow text-lg sm:text-xl leading-snug">
+              Dream Lab — Undergraduate Researcher
+            </h3>
+            <p className="text-sm text-mute shrink-0">Jan 2025 – May 2026</p>
+          </div>
           <ul className="space-y-1.5 text-base text-[#c8c8c8] mb-3">
-            <li className="bullet-dot">Research on Creativity Support Tools</li>
-            <li className="bullet-dot">Large image and HTML datasets</li>
-            <li className="bullet-dot">Interaction design principles</li>
-            <li className="bullet-dot">Agentic workflows for design iteration</li>
+            <li className="bullet-dot">
+              Conducted research in human–AI interaction and creativity support systems.
+            </li>
+            <li className="bullet-dot">
+              Designed and implemented Mosaic, a retrieval-based inspiration and reflection
+              assistant for UI designers.
+            </li>
+            <li className="bullet-dot">
+              Built a full-stack Figma plugin using TypeScript, React, FastAPI, vector databases,
+              and multimodal LLMs.
+            </li>
+            <li className="bullet-dot">
+              Conducted user studies and analyzed quantitative and qualitative results.
+            </li>
           </ul>
           <p className="text-sm text-mute italic">
-            I work in DREAMLab, focusing on human-centered AI and creative tooling.
+            Focused on human-centered AI and creative tooling; Mosaic will also support thesis work
+            on Creativity Support Tools.
           </p>
         </article>
 
         <div className="border-t border-line" />
 
         <article>
-          <h3 className="text-glow text-lg sm:text-xl mb-2 leading-snug">
-            UrbanResilience Lab — Natural Disaster Data Analysis
-          </h3>
-          <p className="body-copy mb-2">
-            I contributed to multiple disaster-focused projects, including:
-          </p>
+          <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-2">
+            <h3 className="text-glow text-lg sm:text-xl leading-snug">
+              UrbanResilience Lab — Research Assistant
+            </h3>
+            <p className="text-sm text-mute shrink-0">Jan 2025 – May 2026</p>
+          </div>
           <ul className="space-y-1.5 text-base text-[#c8c8c8] mb-3">
-            <li className="bullet-dot">Collecting and cleaning NOAA, wildfire, and flood datasets</li>
-            <li className="bullet-dot">Geospatial analysis using QGIS, shapefiles, and satellite imagery</li>
             <li className="bullet-dot">
-              Supporting PhD students with modeling disaster impacts and infrastructure vulnerability
+              Curated and processed satellite imagery, street-level imagery, and GIS datasets
+              associated with natural disasters.
+            </li>
+            <li className="bullet-dot">
+              Supported research on infrastructure resilience and environmental damage assessment.
+            </li>
+            <li className="bullet-dot">
+              Evaluated computer vision models for events including the Palisades Fire.
+            </li>
+            <li className="bullet-dot">
+              Collected and cleaned NOAA, wildfire, and flood datasets; used QGIS, shapefiles, and
+              satellite imagery for geospatial analysis.
             </li>
           </ul>
           <p className="text-sm text-mute italic">

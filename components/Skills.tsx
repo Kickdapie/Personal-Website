@@ -2,15 +2,37 @@ export default function Skills() {
   const skillCategories = [
     {
       title: 'Languages',
-      items: ['Python', 'Java', 'C++', 'JavaScript/TypeScript', 'HTML/CSS', 'SQL'],
-    },
-    {
-      title: 'AI/ML',
-      items: ['LLMs', 'embeddings', 'RAG', 'multimodal models', 'data processing'],
+      items: ['Python', 'Java', 'JavaScript', 'TypeScript', 'C++', 'SQL', 'HTML/CSS'],
     },
     {
       title: 'Frameworks & Tools',
-      items: ['FastAPI', 'Streamlit', 'React', 'Next.js', 'Docker', 'Kafka', 'Celery', 'Kong Gateway'],
+      items: [
+        'React',
+        'Next.js',
+        'FastAPI',
+        'Streamlit',
+        'Git',
+        'Figma API',
+        'Pandas',
+        'NumPy',
+        'Docker',
+        'Kafka',
+        'Celery',
+        'Kong Gateway',
+      ],
+    },
+    {
+      title: 'AI/ML',
+      items: [
+        'PyTorch',
+        'Transformers',
+        'RAG',
+        'Vector Databases',
+        'LLMs',
+        'embeddings',
+        'multimodal models',
+        'data processing',
+      ],
     },
     {
       title: 'Data/Infra',
@@ -18,7 +40,7 @@ export default function Skills() {
     },
     {
       title: 'Other',
-      items: ['UI/UX prototyping (Penpot, Figma)', 'Git', 'data visualization'],
+      items: ['UI/UX prototyping (Penpot, Figma)', 'data visualization'],
     },
   ]
 

@@ -1,6 +1,8 @@
 import Hero from '@/components/Hero'
 import About from '@/components/About'
+import Education from '@/components/Education'
 import Research from '@/components/Research'
+import Publications from '@/components/Publications'
 import Experience from '@/components/Experience'
 import Skills from '@/components/Skills'
 import Coursework from '@/components/Coursework'
@@ -26,7 +28,9 @@ export default function Home() {
           <div className="space-y-4 min-w-0">
             <Hero />
             <About />
+            <Education />
             <Research />
+            <Publications />
             <Experience />
             <Skills />
             <Coursework />

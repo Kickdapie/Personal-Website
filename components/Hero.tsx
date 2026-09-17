@@ -19,22 +19,22 @@ export default function Hero() {
 
         <div className="min-w-0 flex-1">
           <p className="body-copy mb-3">
-            Hey — I&apos;m <span className="text-glow">Danny Nguyen</span>, a computer science
-            student specializing in{' '}
+            Hey — I&apos;m <span className="text-glow">Danny Nguyen</span>, a Cornell M.Eng. student
+            in Computer Science focusing on{' '}
             <span className="text-glow">Artificial Intelligence</span>,{' '}
             <span className="text-glow">Human–AI Interaction</span>, and{' '}
             <span className="text-glow">Data Science</span>.
           </p>
           <p className="body-copy mb-4 text-mute">
-            Accelerated degree path · Graduate-level research · Production-grade software
+            Simons Graduate Fellow · Texas A&amp;M Summa Cum Laude · Creativity-support research
           </p>
 
           <p className="text-sm text-mute mb-2 tracking-wide">quick facts</p>
           <ul className="space-y-1.5 text-base text-[#c8c8c8]">
-            <li className="bullet-dot">3-year CS degree path + graduate coursework</li>
-            <li className="bullet-dot">Research in DreamLab &amp; UrbanResilience Lab</li>
-            <li className="bullet-dot">Internships in AI systems &amp; web development</li>
-            <li className="bullet-dot">Building multimodal &amp; creativity-support tools</li>
+            <li className="bullet-dot">M.Eng. CS @ Cornell (Expected May 2027)</li>
+            <li className="bullet-dot">B.A. CS @ Texas A&amp;M · GPA 3.97 · Summa Cum Laude</li>
+            <li className="bullet-dot">Published Mosaic in Explorations (TAMU Undergraduate Journal)</li>
+            <li className="bullet-dot">Research in Dream Lab &amp; UrbanResilience Lab</li>
           </ul>
         </div>
       </div>

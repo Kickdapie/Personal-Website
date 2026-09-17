@@ -1,8 +1,18 @@
 const projects = [
   {
-    title: 'Multimodal Inspiration Assistant',
+    title: 'Mosaic — Multimodal Inspiration Assistant',
     description:
-      'AI model and UI tool that helps designers explore similar websites or design patterns from sketches, screenshots, or conceptual prompts.',
+      'Retrieval-based inspiration and reflection assistant for UI designers. Full-stack Figma plugin with TypeScript, React, FastAPI, vector databases, and multimodal LLMs — helping designers explore similar patterns from sketches, screenshots, or prompts.',
+  },
+  {
+    title: 'Sentiment Analysis of Environmental Discourse',
+    description:
+      'Analyzed public sentiment regarding whole milk policy and school nutrition programs. Applied VADER, RoBERTa, DistilBERT, TF–IDF, pandas, NewsRSS, and Reddit data in a four-person team comparing model performance.',
+  },
+  {
+    title: 'Figma-to-Frontend MCP Server',
+    description:
+      'Designed the architecture of an automated Figma-to-code workflow and developed implementation plans for integrating LLM-based systems.',
   },
   {
     title: 'Weather Notification System',
