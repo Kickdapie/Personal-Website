@@ -7,25 +7,40 @@ import Coursework from '@/components/Coursework'
 import Projects from '@/components/Projects'
 import CareerGoals from '@/components/CareerGoals'
 import OutsideTech from '@/components/OutsideTech'
-import Navigation from '@/components/Navigation'
+import Sidebar from '@/components/Sidebar'
 
 export default function Home() {
   return (
     <main className="min-h-screen">
-      <Navigation />
-      <Hero />
-      <About />
-      <Research />
-      <Experience />
-      <Skills />
-      <Coursework />
-      <Projects />
-      <CareerGoals />
-      <OutsideTech />
-      <footer className="bg-gray-900 text-white py-8 text-center">
-        <p className="text-gray-400">© 2024. Built with Next.js and Tailwind CSS.</p>
-      </footer>
+      <div className="site-shell">
+        <header className="mb-8 sm:mb-10 text-center animate-fade-up">
+          <h1 className="site-title text-2xl sm:text-4xl md:text-5xl animate-glow-pulse">
+            DANNY
+          </h1>
+          <p className="mt-3 text-sm sm:text-lg text-mute tracking-wide">
+            danny.dev<span className="animate-blink text-glow">_</span>
+          </p>
+        </header>
+
+        <div className="grid gap-4 lg:grid-cols-[1fr_240px] lg:gap-5 items-start">
+          <div className="space-y-4 min-w-0">
+            <Hero />
+            <About />
+            <Research />
+            <Experience />
+            <Skills />
+            <Coursework />
+            <Projects />
+            <CareerGoals />
+            <OutsideTech />
+          </div>
+          <Sidebar />
+        </div>
+
+        <footer className="mt-8 text-center text-sm text-mute/70 border-t border-line pt-6">
+          <p>© 2024–2026 Danny Nguyen · Built with Next.js</p>
+        </footer>
+      </div>
     </main>
   )
 }
-

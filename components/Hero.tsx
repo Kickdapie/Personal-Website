@@ -1,32 +1,43 @@
 export default function Hero() {
   return (
-    <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary-50 via-white to-primary-50 pt-20">
-      <div className="max-w-4xl mx-auto px-6 text-center">
-        <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 animate-fade-in">
-          Danny Nguyen
-        </h1>
-        <img src="/Headshot.jpg" alt="My headshot" className="w-48 h-48 rounded-full mx-auto mb-6 object-cover object-top shadow-lg" />
-        <h3 className="text-5xl md:text-6xl font-bold text-gray-500 mb-6 animate-fade-in">
-          Computer Science Student
-        </h3>
-        <p className="text-xl md:text-2xl text-gray-600 mb-4">
-          Specializing in <span className="text-primary-600 font-semibold">Artificial Intelligence</span>,{' '}
-          <span className="text-primary-600 font-semibold">Human–AI Interaction</span>, and{' '}
-          <span className="text-primary-600 font-semibold">Data Science</span>
-        </p>
-        <p className="text-lg text-gray-500 max-w-2xl mx-auto">
-          Accelerated degree path • Graduate-level research • Production-grade software
-        </p>
-        <div className="mt-8">
-          <a
-            href="#about"
-            className="inline-block bg-primary-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-primary-700 transition-colors shadow-lg hover:shadow-xl"
-          >
-            Learn More
-          </a>
+    <section id="welcome" className="panel animate-fade-up">
+      <h2 className="panel-title flex items-center gap-2">
+        <span aria-hidden>☾</span> WELCOME TO DANNY.DEV/
+      </h2>
+
+      <div className="flex flex-col sm:flex-row gap-5 sm:gap-6">
+        <div className="shrink-0 mx-auto sm:mx-0">
+          <div className="border border-line p-1 bg-void shadow-glow">
+            <img
+              src="/Headshot.jpg"
+              alt="Danny Nguyen headshot"
+              className="w-36 h-36 sm:w-40 sm:h-40 object-cover object-top block"
+            />
+          </div>
+          <p className="mt-2 text-center text-xs text-mute tracking-wide">danny.png</p>
+        </div>
+
+        <div className="min-w-0 flex-1">
+          <p className="body-copy mb-3">
+            Hey — I&apos;m <span className="text-glow">Danny Nguyen</span>, a computer science
+            student specializing in{' '}
+            <span className="text-glow">Artificial Intelligence</span>,{' '}
+            <span className="text-glow">Human–AI Interaction</span>, and{' '}
+            <span className="text-glow">Data Science</span>.
+          </p>
+          <p className="body-copy mb-4 text-mute">
+            Accelerated degree path · Graduate-level research · Production-grade software
+          </p>
+
+          <p className="text-sm text-mute mb-2 tracking-wide">quick facts</p>
+          <ul className="space-y-1.5 text-base text-[#c8c8c8]">
+            <li className="bullet-dot">3-year CS degree path + graduate coursework</li>
+            <li className="bullet-dot">Research in DreamLab &amp; UrbanResilience Lab</li>
+            <li className="bullet-dot">Internships in AI systems &amp; web development</li>
+            <li className="bullet-dot">Building multimodal &amp; creativity-support tools</li>
+          </ul>
         </div>
       </div>
     </section>
   )
 }
-

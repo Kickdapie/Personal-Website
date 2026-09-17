@@ -6,23 +6,55 @@
   html {
     scroll-behavior: smooth;
   }
-  
+
   body {
-    @apply bg-gray-50 text-gray-900;
+    @apply bg-void text-mute font-mono antialiased;
+    background-image:
+      radial-gradient(rgba(82, 255, 184, 0.04) 1px, transparent 1px),
+      linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+    background-size: 24px 24px, 48px 48px, 48px 48px;
+    background-position: 0 0, 0 0, 0 0;
+  }
+
+  ::selection {
+    @apply bg-glow/30 text-glow;
   }
 }
 
 @layer components {
-  .section-container {
-    @apply max-w-4xl mx-auto px-6 py-16;
+  .site-shell {
+    @apply max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12;
   }
-  
-  .section-title {
-    @apply text-3xl md:text-4xl font-bold mb-8 text-gray-900;
+
+  .panel {
+    @apply bg-panel/90 border border-line rounded-md p-4 sm:p-5 shadow-glow backdrop-blur-[2px];
   }
-  
-  .card {
-    @apply bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow duration-300;
+
+  .panel-title {
+    @apply font-pixel text-[11px] sm:text-xs text-glow tracking-wide mb-4;
+    text-shadow: 0 0 10px rgba(82, 255, 184, 0.45);
+  }
+
+  .site-title {
+    @apply font-pixel text-glow text-center tracking-widest;
+    text-shadow: 0 0 12px rgba(82, 255, 184, 0.55), 0 0 32px rgba(82, 255, 184, 0.25);
+  }
+
+  .body-copy {
+    @apply text-[15px] sm:text-base leading-relaxed text-[#c8c8c8];
+  }
+
+  .bullet-dot::before {
+    content: '•';
+    @apply text-glow mr-2;
+  }
+
+  .nav-star {
+    @apply text-glow/70 mr-2 transition-colors;
+  }
+
+  .link-glow {
+    @apply text-[#c8c8c8] hover:text-glow transition-colors duration-200;
   }
 }
-

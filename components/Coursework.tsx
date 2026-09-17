@@ -7,24 +7,23 @@ export default function Coursework() {
     'Data Structures',
     'Computer Organization',
     'Cybersecurity',
-    'Operating Systems'
+    'Operating Systems',
   ]
 
   return (
-    <section id="coursework" className="section-container bg-white">
-      <h2 className="section-title">Coursework</h2>
-      
-      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+    <section id="coursework" className="panel">
+      <h2 className="panel-title flex items-center gap-2">
+        <span aria-hidden>☾</span> COURSEWORK
+      </h2>
+
+      <ul className="grid sm:grid-cols-2 gap-x-4 gap-y-1.5 text-base text-[#c8c8c8]">
         {courses.map((course) => (
-          <div
-            key={course}
-            className="bg-gray-50 rounded-lg p-4 hover:bg-primary-50 transition-colors border border-gray-200"
-          >
-            <p className="text-gray-800 font-medium">{course}</p>
-          </div>
+          <li key={course} className="flex gap-2">
+            <span className="text-glow shrink-0">-</span>
+            {course}
+          </li>
         ))}
-      </div>
+      </ul>
     </section>
   )
 }
-
